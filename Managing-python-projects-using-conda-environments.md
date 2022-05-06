@@ -42,3 +42,11 @@ conda activate [environment-name]
 pip install cookiecutter
 ```
 Optional: Synchronize your folder with GitHub
+
+
+### Export environment file
+
+```console
+activate <environment-name>
+conda env export > [environment-name].yml
+```
