@@ -19,6 +19,9 @@ Install ipykernel:
 conda activate TTNT_prediction
 pip install ipykernel
 python -m ipykernel install --user --name [environment-name] --display-name "[display-name]"
+```
+(optional)
+```console
 conda install -c conda-forge jupyterlab
 ```
 
