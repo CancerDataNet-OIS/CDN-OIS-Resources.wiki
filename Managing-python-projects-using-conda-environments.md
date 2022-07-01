@@ -16,7 +16,7 @@ conda create -n [environment-name] python=3.9
 
 Install ipykernel:
 ```console
-conda activate TTNT_prediction
+conda activate [environment-name]
 pip install ipykernel
 python -m ipykernel install --user --name [environment-name] --display-name "[display-name]"
 ```
