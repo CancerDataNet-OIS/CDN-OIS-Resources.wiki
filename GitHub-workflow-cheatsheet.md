@@ -1,4 +1,4 @@
-# Workflow
+## General workflow
 
 Modifying a code to modify or include a feature.
 1) Create the work order:
@@ -17,6 +17,14 @@ Modifying a code to modify or include a feature.
 4) Merge the branch to the main:
 - The data scientist receives a notification per e-mail
 - Hits the button **Merge**
+
+## Reverting a commit
+
+1) On GitHub desktop, select the branch to revert, select History
+2) Right-click on the commit and **Revert Changes in Commit**
+3) **Push origin**
+
+## Cheatsheets
 
 Here are funny cheatsheets from [girliemac.com](https://girliemac.com/blog/2017/12/26/git-purr/)
 ![image](https://user-images.githubusercontent.com/63094032/177814019-79d21cb8-78f1-4ae7-85ef-7347c926104b.jpeg)
