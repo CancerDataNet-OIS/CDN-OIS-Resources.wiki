@@ -54,6 +54,11 @@ activate <environment-name>
 conda env export > [environment-name].yml
 ```
 
+### convert .ipynb to .py file
+```console
+pip install nbconvert
+jupyter nbconvert --to script my_notebook.ipynb
+```
 
 ### Create .exe
 
