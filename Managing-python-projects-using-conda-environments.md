@@ -53,3 +53,13 @@ Optional: Synchronize your folder with GitHub
 activate <environment-name>
 conda env export > [environment-name].yml
 ```
+
+
+### Create .exe
+
+```console
+pip install pyinstaller
+pip install auto-py-to-exe
+auto-py-to-exe
+```
+In the auto-py-to-exe GUI you can choose the file you want to pack into an exe as well as several options including an icon (must be an .ico file)
