@@ -5,12 +5,12 @@ Ctrl + R
 
 
 Open VS code from Windows Explorer folder:
-Go to desired folder in Explorer and type where path is displayed
+Go to desired folder in Explorer and type where path is displayed. This will open a command promt at the current folder.
 ```console
 cmd
 ```
-This will open a command promt at the current folder.
-Open VS Code with
+
+Open VS Code from command line with
 ```console
 code .
 ```
