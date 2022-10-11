@@ -65,7 +65,7 @@ _need screencap -> conflict in VS Code, highlight resolution buttons_
 git commit -m "Resolved merge conflict by xyz"
 ```
 
-8) Push the new commit to GitHub. Open the pull request and it should now be able to be merged.
+8) Push the new commit to GitHub. Open the pull request and the branch should now be able to be merged.
 
 _need screencap -> Push in GitHub Desktop_
 _need screencap -> Pull request which is now able to be automatically merged_
