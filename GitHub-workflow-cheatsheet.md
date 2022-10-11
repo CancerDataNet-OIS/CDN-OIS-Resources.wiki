@@ -24,6 +24,52 @@ Modifying a code to modify or include a feature.
 2) Right-click on the commit and **Revert Changes in Commit**
 3) **Push origin**
 
+## Dealing with merge conflicts
+
+If there is only a minor conflict, you should be able to edit the script within GitHub. However, more frequently it will be too "complex" for GitHub to display, and you will need to address the conflicts manually.
+
+The [guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line) by GitHub covers the step-by-step process well. A specific workflow for our purposes is outlined below:
+
+1) Open a new pull request and check to see whether the branch can be automatically merged.
+
+2) If there is a merge conflict, see if it is possible to resolve in GitHub.
+
+_need screencap -> highlight error button_
+
+The editor will have the section highlighted with the conflict markers `<<<<<<<`, `=======` and `>>>>>>>`. The arrows will indicate which branch each of the versions belong to, separated by the equal signs.
+
+_need screencap -> example of GitHub editor_
+
+This can be very simply resolved by choosing which version is preferred or editing the section of code to include both. The conflict is then resolved by removing the conflict markers and saving the new script/text. Once completed, the pull request can be successfully merged.
+
+3) If it is not possible to use the editor in GitHub, you will be prompted to resolve the merge conflicts using the command line. If this is the case, update your local working repo and move to the branch you are attempting to merge. Make sure it is up to date with the latest commits.
+
+![image](https://user-images.githubusercontent.com/97443537/195114167-7211f247-98e6-4884-9b94-cd69f955a5b3.png)
+
+![image](https://user-images.githubusercontent.com/97443537/195115929-01e486e9-c961-4f1e-85aa-0f6d814ea6a9.png)
+
+4) Once updated, move to your local GitHub folder and right-click the repo folder. Click "Git Bash Here", which will open a command window. This is part of a default Git installation, so it should be available if you have already been using Git and GitHub.
+
+![image](https://user-images.githubusercontent.com/97443537/195116619-63f81ac3-cfed-4f44-8820-8ecd94858c45.png)
+
+5) Type the command `git status` to generate a list of files affected by the merge conflict.
+
+_need screencap -> output of the above command_
+
+6) Open the repo VS Code. The affected files should come up in the explorer highlighted in red. From here the conflicts can be resolved one by one as they would in step 2. Additionally, in VS Code there is a useful feature where you can quickly select which branch has the preferred changes by clicking on the links above each merge conflict. This will automatically remove the markers. Keep in mind that you may want to keep some changes from both branches, so be prepared to adjust the script and manually remove the conflict markers `<<<<<<< HEAD`, `=======` and `>>>>>>> branch`.
+
+_need screencap -> conflict in VS Code, highlight resolution buttons_
+
+7) Once all the merge conflicts have been resolved, return to Git Bash and update the branch with a new commit and comment.
+```
+git commit -m "Resolved merge conflict by xyz"
+```
+
+8) Push the new commit to GitHub. Open the pull request and it should now be able to be merged.
+
+_need screencap -> Push in GitHub Desktop_
+_need screencap -> Pull request which is now able to be automatically merged_
+
 ## Cheatsheets
 
 Here are funny cheatsheets from [girliemac.com](https://girliemac.com/blog/2017/12/26/git-purr/)
