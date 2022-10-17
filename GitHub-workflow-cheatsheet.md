@@ -42,33 +42,71 @@ _need screencap -> example of GitHub editor_
 
 This can be very simply resolved by choosing which version is preferred or editing the section of code to include both. The conflict is then resolved by removing the conflict markers and saving the new script/text. Once completed, the pull request can be successfully merged.
 
-3) If it is not possible to use the editor in GitHub, you will be prompted to resolve the merge conflicts using the command line. If this is the case, update your local working repo and move to the branch you are attempting to merge. Make sure it is up to date with the latest commits.
+3) If it is not possible to use the editor in GitHub, you will be prompted to resolve the merge conflicts using GitHub Desktop or the command line.
+
+![image](https://user-images.githubusercontent.com/97443537/196205897-a9b12c5e-112b-45ee-bf1a-a18f1135d197.png)
+
+If this is the case, update your local working repo and move to the master branch. Make sure it is up to date with the latest commits.
 
 ![image](https://user-images.githubusercontent.com/97443537/195114167-7211f247-98e6-4884-9b94-cd69f955a5b3.png)
 
-![image](https://user-images.githubusercontent.com/97443537/195115929-01e486e9-c961-4f1e-85aa-0f6d814ea6a9.png)
+![image](https://user-images.githubusercontent.com/97443537/196209286-c5bb1878-b9fc-4866-a875-c66529b3248b.png)
 
+### Using GitHub Desktop:
+4) Once updated, go to the "Branch" menu and select "Merge into current branch..." (also can use the keyboard shortcut Ctrl+Shift+M), then select the branch you want to merge with the conflict. It is possible to select whether you want to create a merge commit, squash and merge or rebase. Generally a merge commit is the best option.
+
+![image](https://user-images.githubusercontent.com/97443537/196210052-45ce53e1-8bd8-4aa8-92e0-f7c1e1e23aaf.png)
+
+![image](https://user-images.githubusercontent.com/97443537/196210265-e6e657ed-9620-466f-a531-654235fa8c97.png)
+
+5) After the merge commit has been create, you will be prompted to resolve the conflicts before the merge. Here you have a few options in the dropdown menu, including the option to just pick which version is preferred (from master or branch). Best practice is to go for the default option and open in VS Code.
+
+![image](https://user-images.githubusercontent.com/97443537/196211505-e377d44f-e1ef-48a3-acab-882f52a5e207.png)
+
+The files affected by the merge conflict will appear in red, and you will have the option to resolve the issues using a merge editor, which can be opened by clicking the prompt in the bottom right: 
+
+![image](https://user-images.githubusercontent.com/97443537/196215709-af1e2f62-2672-4020-a9e2-485e85496547.png)
+
+The merge editor will open three parallel versions of the syntax: the master, the branch, and a resulting version. Here there are a few links where you can select a given version to use. Alternatively, it is possible simply to modify the final version and complete the process.
+
+![image](https://user-images.githubusercontent.com/97443537/196217201-692d5044-d447-45a1-8da4-7cafd01f7d33.png)
+
+In this example, the resolution to the conflict is just to take to changes in the incoming branch. Click the finalize merge button in the bottom right complete the process.
+
+6) Perform the merge. This can be done in VS Code or GitHub Desktop.
+
+![image](https://user-images.githubusercontent.com/97443537/196218062-02c74176-5998-463f-b063-7f0f8050b818.png)
+
+![image](https://user-images.githubusercontent.com/97443537/196218113-5e2a747b-0df6-457f-8957-0d7f03e50824.png)
+
+
+### Using the command line:
 4) Once updated, move to your local GitHub folder and right-click the repo folder. Click "Git Bash Here", which will open a command window. This is part of a default Git installation, so it should be available if you have already been using Git and GitHub.
 
 ![image](https://user-images.githubusercontent.com/97443537/195116619-63f81ac3-cfed-4f44-8820-8ecd94858c45.png)
 
-5) Type the command `git status` to generate a list of files affected by the merge conflict.
+5) Attempt to perform the merge with the command `git merge [BRANCH NAME]`. Since there are conflicts, this will fail. Type the command `git status` to generate a list of files affected by the merge conflict. These will be listed under "Unmerged paths:" and "both modified:".
 
-_need screencap -> output of the above command_
+![image](https://user-images.githubusercontent.com/97443537/196219339-b4bd9b4e-14ff-4197-94bb-00452a5857ee.png)
 
 6) Open the repo VS Code. The affected files should come up in the explorer highlighted in red. From here the conflicts can be resolved one by one as they would in step 2. Additionally, in VS Code there is a useful feature where you can quickly select which branch has the preferred changes by clicking on the links above each merge conflict. This will automatically remove the markers. Keep in mind that you may want to keep some changes from both branches, so be prepared to adjust the script and manually remove the conflict markers `<<<<<<< HEAD`, `=======` and `>>>>>>> branch`.
 
-_need screencap -> conflict in VS Code, highlight resolution buttons_
+![image](https://user-images.githubusercontent.com/97443537/196220661-f8714d5a-2230-46fe-9573-ccbc82e87eba.png)
 
-7) Once all the merge conflicts have been resolved, return to Git Bash and update the branch with a new commit and comment.
+7) Once all the merge conflicts have been resolved, return to Git Bash to stage the changes and update the branch with a new commit and comment.
 ```
+git add .
+
 git commit -m "Resolved merge conflict by xyz"
 ```
 
-8) Push the new commit to GitHub. Open the pull request and the branch should now be able to be merged.
+![image](https://user-images.githubusercontent.com/97443537/196221349-d8f2e938-6625-444b-894a-333567a827f5.png)
 
-_need screencap -> Push in GitHub Desktop_
-_need screencap -> Pull request which is now able to be automatically merged_
+8) Push the new commit to GitHub. Open the pull request and the branch should now be merged.
+
+![image](https://user-images.githubusercontent.com/97443537/196222007-08ce058a-1126-4b9a-9b40-67e769a3a19c.png)
+
+![image](https://user-images.githubusercontent.com/97443537/196222202-6f675f43-ff9f-46ab-9a6c-a4e5cbe5ac22.png)
 
 ## Cheatsheets
 
