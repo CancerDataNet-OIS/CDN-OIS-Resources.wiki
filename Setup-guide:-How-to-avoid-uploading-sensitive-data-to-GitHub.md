@@ -2,11 +2,36 @@
 
 Since we use Jupyter notebooks for our projects, it is important to keep in mind that the entirety of the notebooks are synchronised with GitHub by default, including outputs and metadata. Outputs might include things like patient pseudonyms, which needs to be strictly avoided. There are few also a few quality-of-life reasons to remove outputs and metadata from the notebooks: the size of the notebooks can also balloon if lots of data-heavy outputs are being generated; and the deltas for new commits can be misleading if metadata (such as the execution counter) changes without any substantive changes to the code.
 
-To keep the the workflow simple, any new user to our projects using Git should follow this installation and configuration guide
+To keep the the workflow simple, any new user to our projects using Git should follow this installation and configuration guide.
 
-Guide TBD
+# Installation and setup
+## 1. Python package and global installation
 
-### Troubleshooting
+To remove metadata and outputs from our notebooks, we utilise the Python package `nbstripout`. It is called from each user's local Python installation. Because we use Anaconda and have separate conda environments for each project, this package should be installed in the base conda environment to ensure that git can access it, regardless of project.
+
+1. Start Anaconda in a terminal and, if not by default, activate the base environment.
+```
+conda activate base
+```
+2. Install `nbstripout` and `nbconvert`.
+```
+pip install nbstripout nbconvert
+```
+3. Once installed in Python, set up the git filter.
+```
+nbstripout --install --global
+```
+
+## 2. Git configuration
+
+Once the filter has been set up in git via the `nbstripout` Python package, it is important to check the implementation and make some adjustments to the global configuration.
+
+1. Open Git Bash. The particular repo and branch aren't important, since we are interested in the global git configuration.
+2. Open the global git configuration and verify that the `nbstripout` filter has been properly set up.
+
+_Guide TBD_
+
+# Troubleshooting
 
 **VS Code or GitHub Desktop are showing me modified files, but aren't displaying any changes!**
 
@@ -15,3 +40,16 @@ This problem can occur if you have made no changes to the script in a notebook, 
 git restore "[FILENAME]"
 ```
 This will undo any saved changes and revert the named file to the last commit. If calling `git restore` in Git Bash, make sure you are in the correct repo and have your working branch checked out.
+
+### References
+[Git Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
+[Guide to Git Attributes](https://git-scm.com/book/en/v2/Customizing-Git-Git-Attributes)
+
+[git config Tutorial](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-config)
+
+[Documentation for npstripout](https://pypi.org/project/nbstripout/0.6.1/)
+
+[33eyes' filter config with nbconvert](https://gist.github.com/33eyes/431e3d432f73371509d176d0dfb95b6e)
+
+[Till Hoffmann's config with nbconvert](https://tillahoffmann.github.io/2017/04/17/versioning-jupyter-notebooks-with-git.html)
