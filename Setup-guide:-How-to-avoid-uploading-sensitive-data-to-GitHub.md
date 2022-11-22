@@ -27,8 +27,21 @@ nbstripout --install --global
 Once the filter has been set up in git via the `nbstripout` Python package, it is important to check the implementation and make some adjustments to the global configuration.
 
 1. Open Git Bash. The particular repo and branch aren't important, since we are interested in the global git configuration.
-2. Open the global git configuration and verify that the `nbstripout` filter has been properly set up.
+2. Open the global git configuration and verify that the `nbstripout` filter has been properly set up. This will open the global `.gitconfig` data in your default editor (most likely VS Code).
+```
+git --global --edit
+```
+3. Check the path which calls the nbstripout filter. It should be the base Python installation.
+4. To prevent the filter from failing silently, add the following argument under the configuration for `[filter "nbstripout"]`: 
+```
+required = true
+```
+5. Save and close `.gitconfig`.
 
+Once complete, the global git configuration has been set up so the `nbstripout` filter can be called in any repo.
+
+
+## 3. Call the filter in the repo's .gitattributes.
 _Guide TBD_
 
 # Troubleshooting
