@@ -5,6 +5,9 @@ Since we use Jupyter notebooks for our projects, it is important to keep in mind
 To keep the the workflow simple, any new user to our projects using Git should follow this installation and configuration guide.
 
 # Installation and setup
+
+If you have not worked on a project using git before, follow all the steps below. If the global configuration has already been set up and you are starting a new project, skip to 
+
 ## 1. Python package and global installation
 
 To remove metadata and outputs from our notebooks, we utilise the Python package `nbstripout`. It is called from each user's local Python installation. Because we use Anaconda and have separate conda environments for each project, this package should be installed in the base conda environment to ensure that git can access it, regardless of project.
@@ -41,7 +44,7 @@ required = true
 Once complete, the global git configuration has been set up so the `nbstripout` filter can be called in any repo.
 
 
-## 3. Call the filter in the repo's .gitattributes.
+## 3. Call the filter in the repo's .gitattributes file
 _Guide TBD_
 
 # Troubleshooting
