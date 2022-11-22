@@ -6,7 +6,7 @@ To keep the the workflow simple, any new user to our projects using Git should f
 
 # Installation and setup
 
-If you have not worked on a project using git before, follow all the steps below. If the global configuration has already been set up and you are starting a new project, skip to 
+If you have not worked on a project using git before, follow all the steps below. If the global configuration has already been set up and you are starting a new project, skip to [step 3](https://github.com/CancerDataNet-OIS/CDN-OIS-Resources/wiki/Setup-guide:-How-to-avoid-uploading-sensitive-data-to-GitHub#3-call-the-filter-in-the-repos-gitattributes-file).
 
 ## 1. Python package and global installation
 
