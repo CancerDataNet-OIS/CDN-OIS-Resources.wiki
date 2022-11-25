@@ -35,6 +35,8 @@ Once the filter has been set up in git via the `nbstripout` Python package, it i
 git --global --edit
 ```
 3. Check the path which calls the nbstripout filter. It should be the base Python installation.
+![image](https://user-images.githubusercontent.com/97443537/204024285-b6cd5131-62f6-4696-bf0b-93fb753be066.png)
+
 4. To prevent the filter from failing silently, add the following argument under the configuration for `[filter "nbstripout"]`: 
 ```
 required = true
