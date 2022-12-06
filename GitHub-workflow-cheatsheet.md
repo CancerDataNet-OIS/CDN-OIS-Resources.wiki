@@ -34,11 +34,11 @@ The [guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-req
 
 2) If there is a merge conflict, see if it is possible to resolve in GitHub.
 
-_need screencap -> highlight error button_
+![image](https://user-images.githubusercontent.com/97443537/205887432-0127c8ae-19a0-4ed1-a9d1-7b0d0bfccf32.png)
 
 The editor will have the section highlighted with the conflict markers `<<<<<<<`, `=======` and `>>>>>>>`. The arrows will indicate which branch each of the versions belong to, separated by the equal signs.
 
-_need screencap -> example of GitHub editor_
+![image](https://user-images.githubusercontent.com/97443537/205887719-bf2110eb-0c37-4eb6-968a-35eb897c1abe.png)
 
 This can be very simply resolved by choosing which version is preferred or editing the section of code to include both. The conflict is then resolved by removing the conflict markers and saving the new script/text. Once completed, the pull request can be successfully merged.
 
