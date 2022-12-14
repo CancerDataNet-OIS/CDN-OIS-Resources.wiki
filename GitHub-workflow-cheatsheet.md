@@ -110,6 +110,9 @@ git commit -m "Resolved merge conflict by xyz"
 
 ## Cheatsheets
 
+To pull the main in the Terminal:
+`git pull origin main`
+
 Here are funny cheatsheets from [girliemac.com](https://girliemac.com/blog/2017/12/26/git-purr/)
 ![image](https://user-images.githubusercontent.com/63094032/177814019-79d21cb8-78f1-4ae7-85ef-7347c926104b.jpeg)
 
