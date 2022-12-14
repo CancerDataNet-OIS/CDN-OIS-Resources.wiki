@@ -113,6 +113,15 @@ git commit -m "Resolved merge conflict by xyz"
 To pull the main in the Terminal:
 `git pull origin main`
 
+If the main branch changed while you was working on a branch, [git merge main into your branch](https://www.togaware.com/linux/survivor/Git_Merge_Master_into.html)
+```python
+git checkout main
+git pull
+git checkout your_working_branch_name_to_update_because_the_main_changed
+git merge main
+git push
+```
+
 Here are funny cheatsheets from [girliemac.com](https://girliemac.com/blog/2017/12/26/git-purr/)
 ![image](https://user-images.githubusercontent.com/63094032/177814019-79d21cb8-78f1-4ae7-85ef-7347c926104b.jpeg)
 
