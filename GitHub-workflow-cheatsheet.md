@@ -24,6 +24,26 @@ Modifying a code to modify or include a feature.
 2) Right-click on the commit and **Revert Changes in Commit**
 3) **Push origin**
 
+## Useful tips
+
+To pull the main in the Terminal:
+`git pull origin main`
+
+If the main branch changed while you was working on a branch, [git merge main into your branch](https://www.togaware.com/linux/survivor/Git_Merge_Master_into.html)
+```python
+git checkout main
+git pull
+git checkout your_working_branch_name_to_update_because_the_main_changed
+git merge main
+git push
+```
+
+To delete a single local branch that has already been merged to main:
+`git branch --delete the_merged_branch_name`
+
+To delete all local branches that have already been merged to main:
+`git branch --merged main | grep -v '^[ *]*main$' | xargs git branch -d`
+
 ## Dealing with merge conflicts
 
 If there is only a minor conflict, you should be able to edit the script within GitHub. However, more frequently it will be too "complex" for GitHub to display, and you will need to address the conflicts manually.
@@ -109,24 +129,6 @@ git commit -m "Resolved merge conflict by xyz"
 ![image](https://user-images.githubusercontent.com/97443537/196222202-6f675f43-ff9f-46ab-9a6c-a4e5cbe5ac22.png)
 
 ## Cheatsheets
-
-To pull the main in the Terminal:
-`git pull origin main`
-
-If the main branch changed while you was working on a branch, [git merge main into your branch](https://www.togaware.com/linux/survivor/Git_Merge_Master_into.html)
-```python
-git checkout main
-git pull
-git checkout your_working_branch_name_to_update_because_the_main_changed
-git merge main
-git push
-```
-
-To delete a single local branch that has already been merged to main:
-`git branch --delete the_merged_branch_name`
-
-To delete all local branches that have already been merged to main:
-`git branch --merged main | grep -v '^[ *]*main$' | xargs git branch -d`
 
 Here are funny cheatsheets from [girliemac.com](https://girliemac.com/blog/2017/12/26/git-purr/)
 ![image](https://user-images.githubusercontent.com/63094032/177814019-79d21cb8-78f1-4ae7-85ef-7347c926104b.jpeg)
