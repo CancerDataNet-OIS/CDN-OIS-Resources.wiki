@@ -122,6 +122,12 @@ git merge main
 git push
 ```
 
+To delete a single local branch that has already been merged to main:
+`git branch --delete the_merged_branch_name`
+
+To delete all local branches that have already been merged to main:
+`git branch --merged main | grep -v '^[ *]*main$' | xargs git branch -d`
+
 Here are funny cheatsheets from [girliemac.com](https://girliemac.com/blog/2017/12/26/git-purr/)
 ![image](https://user-images.githubusercontent.com/63094032/177814019-79d21cb8-78f1-4ae7-85ef-7347c926104b.jpeg)
 
