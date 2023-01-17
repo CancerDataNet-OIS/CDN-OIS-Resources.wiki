@@ -32,7 +32,7 @@ Once the filter has been set up in git via the `nbstripout` Python package, it i
 1. Open Git Bash. The particular repo and branch aren't important, since we are interested in the global git configuration.
 2. Open the global git configuration and verify that the `nbstripout` filter has been properly set up. This will open the global `.gitconfig` data in your default editor (most likely VS Code).
 ```
-git --global --edit
+git config --global --edit
 ```
 3. Check the path which calls the nbstripout filter. It should be the base Python installation.
 ![image](https://user-images.githubusercontent.com/97443537/204024285-b6cd5131-62f6-4696-bf0b-93fb753be066.png)
