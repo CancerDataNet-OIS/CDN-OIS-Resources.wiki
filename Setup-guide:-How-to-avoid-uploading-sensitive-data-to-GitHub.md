@@ -49,7 +49,7 @@ Once complete, the global git configuration has been set up so the `nbstripout` 
 ## 3. Call the filter in the repo's .gitattributes file
 _Guide TBD_
 
-If one does not already exist, create a text file ".gitattributes" in the repo's root directory (can also create separate .gitattributes files in individual directories as required).
+If one does not already exist, create a .gitattributes file in the repo's root directory (can also create separate .gitattributes files in individual directories as required).
 
 Add the following line to the file:
 ```
