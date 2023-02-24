@@ -49,6 +49,13 @@ Once complete, the global git configuration has been set up so the `nbstripout` 
 ## 3. Call the filter in the repo's .gitattributes file
 _Guide TBD_
 
+If one does not already exist, create a text file ".gitattributes" in the repo's root directory (can also create separate .gitattributes files in individual directories as required).
+
+Add the following line to the file:
+```
+*.ipynb filter=nbstripout
+```
+
 # Troubleshooting
 
 **VS Code or GitHub Desktop are showing me modified files, but aren't displaying any changes!**
