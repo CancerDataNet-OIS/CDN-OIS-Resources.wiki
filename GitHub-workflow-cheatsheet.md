@@ -48,7 +48,7 @@ To delete all local branches that have already been merged to main:
 
 To stop tracking the changes in .env:
 1) Make sure that .env is in the .gitignore
-2) If the .env keeps to be tracked, clear git cache by running `git rm --cached .env` 
+2) If the .env keeps to be tracked, [clear the git cache](https://stackoverflow.com/questions/1139762/ignore-files-that-have-already-been-committed-to-a-git-repository/1139797#1139797) by running `git rm --cached .env` 
 
 ## Dealing with merge conflicts
 
