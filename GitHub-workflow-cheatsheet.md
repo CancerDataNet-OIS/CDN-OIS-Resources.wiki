@@ -46,6 +46,10 @@ To delete all local branches that have already been merged to main:
 
 `git branch --merged main | grep -v '^[ *]*main$' | xargs git branch -d`
 
+To stop tracking the changes in .env:
+1) Make sure that .env is in the .gitignore
+2) If the .env keeps to be tracked, clear git cache by running `git rm --cached .env` 
+
 ## Dealing with merge conflicts
 
 If there is only a minor conflict, you should be able to edit the script within GitHub. However, more frequently it will be too "complex" for GitHub to display, and you will need to address the conflicts manually.
