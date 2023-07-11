@@ -1,5 +1,6 @@
-### Make sure that the local Datenanalyse repo is updated and all changes are commited and pushe to the online repo.
-1. This can be done by `git status` and seeing no new changes in the repo.
+### Check if the local code is updated on github
+1. Make sure that the local Datenanalyse repo is updated and all changes are commited and pushe to the online repo.
+2. This can be done by `git status` and seeing no new changes in the repo.
 
 ### Fork Datenanalyse for the current quartile
 1. Go to the Datenanalyse online repository page and click on Fork->create a new fork
