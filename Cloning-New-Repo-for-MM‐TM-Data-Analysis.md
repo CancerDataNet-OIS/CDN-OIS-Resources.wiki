@@ -3,7 +3,8 @@
 2. This can be done by 
 ```console
 git status
-``` and seeing no new changes in the repo.
+``` 
+and seeing no new changes in the repo.
 
 ### Fork Datenanalyse for the current quarter
 1. Go to the Datenanalyse online repository page and click on Fork->create a new fork
