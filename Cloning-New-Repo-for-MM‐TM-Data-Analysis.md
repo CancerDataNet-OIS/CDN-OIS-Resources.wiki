@@ -10,5 +10,6 @@
 ### Update the URL of the local repo
 1. Copy the URL of the new forked repo (e.g `https://github.com/TM-MM-Analysis/2023-Q1.git`).
 2. Now in your local terminal navigate to the Datenanalyse folder of the respective quarter (e.g. 2023-Q1).
-3. Use this command to link the upstream url of the repository to the forked repository: ```git remote set-url origin https://github.com/TM-MM-Analysis/2023-Q1.git``` 
+3. Use this command to link the upstream url of the repository to the forked repository: 
+```git remote set-url origin https://github.com/TM-MM-Analysis/2023-Q1.git``` 
 4. Clone the main Datenanalyse repo into the new quarter folder on O: (e.g. 2023-Q2) and onto your local machine. Work on your local machine while updating the repo on O: after completing milestones.
