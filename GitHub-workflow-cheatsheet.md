@@ -18,6 +18,16 @@ Modifying a code to modify or include a feature.
 - The data scientist receives a notification per e-mail
 - Hits the button **Merge**
 
+## ! Data Privacy
+
+- mnpaid is an identification key that allows doctors to identify their patients. The data and project management teams need to communicate the mnpaid to doctors when they ask for data check.
+
+- Data Privacy constraints are built to prevent for patient identification by other persons than doctors and data/project management teams.
+
+- Therefore, the **mnpaid** is converted using a dictionary into an *"mnpaid-anonymized"* variable called **mnppid**. The data analysis team and clients receiving single-patient level data can only  identify patients using the mnppid and are unable to get any personal information on the patients.
+
+- To prevent for uploading data preview in Jupyter Notebooks, run [nbstripout](https://pypi.org/project/nbstripout/) (`nbstripout --install` or `python3 -m nbstripout --install`) in the folder synchronized with GitHub.
+
 ## Reverting a commit
 
 1) On GitHub desktop, select the branch to revert, select History
