@@ -54,7 +54,7 @@ To delete a single local branch that has already been merged to main:
 
 To delete all local branches that have already been merged to main:
 
-`git branch --merged main | grep -v '^[ *]*main$' | xargs git branch -d`
+`git branch --merged master | grep -v '^[ *]*master$' | xargs git branch -d`
 
 To stop tracking the changes in .env:
 1) Make sure that .env is in the .gitignore
